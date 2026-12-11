@@ -2,6 +2,7 @@
 noun|apple|яблоко|n
 noun|book|книга|f
 noun|boy|мальчик|m
+noun|girl|Девочка|f
 noun|cat|кошка;кот|f
 noun|city|город|m
 noun|dog|собака;пёс|f
@@ -12,6 +13,8 @@ noun|water|вода|f
 noun|window|окно|n
 noun|friend|друг;подруга|m
 verb|read|читать|imperf
+verb|play|играть|imperf
+verb|dance|танец|imperf
 verb|write|писать|imperf
 verb|speak|говорить|imperf
 verb|understand|понимать|imperf
